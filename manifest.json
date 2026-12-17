@@ -1,0 +1,16 @@
+{
+    "display_name": "NagaAI provider",
+    "author": "NagaAI",
+    "version": "1.0.0",
+    "homePage": "https://github.com/naga-ai-hub/SillyTavern-NagaAI",
+    "js": "index.js",
+    "loading_order": 100,
+    "auto_update": true,
+    "hooks": {
+        "activate": "onActivate",
+        "enable": "onActivate",
+        "disable": "onDisable",
+        "delete": "onDisable",
+        "clean": "onDisable"
+    }
+}
